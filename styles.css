@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+#map {
+  height: 400px;
+}
+
+#org-list {
+  padding: 1rem;
+}
+
+.org-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.org-card h3 {
+  margin: 0 0 0.5rem 0;
+}
